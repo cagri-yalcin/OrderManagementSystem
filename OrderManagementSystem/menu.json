@@ -1,28 +1,28 @@
-﻿{
-  "RestaurantName": "Çağrı Restoran",
+{
+  "RestaurantName": "Çağrı's Restaurant",
   "Categories": [
     {
-      "CategoryName": "Pideler",
+      "CategoryName": "Pide (Turkish flatbread)",
       "Products": [
         {
           "Id": 1,
-          "Name": "Kıymalı Pide",
+          "Name": "Pide with minced meat",
           "Price": 150.0
         },
         {
           "Id": 2,
-          "Name": "Kuşbaşılı Pide",
+          "Name": "Pide with diced beef",
           "Price": 180.0
         },
         {
           "Id": 3,
-          "Name": "Kaşarlı Pide",
+          "Name": "Pide with cheese",
           "Price": 130.0
         }
       ]
     },
     {
-      "CategoryName": "İçecekler",
+      "CategoryName": "Drinks",
       "Products": [
         {
           "Id": 10,
@@ -31,12 +31,12 @@
         },
         {
           "Id": 11,
-          "Name": "Kola",
+          "Name": "Cola",
           "Price": 45.0
         },
         {
           "Id": 12,
-          "Name": "Su",
+          "Name": "Water",
           "Price": 15.0
         }
       ]
