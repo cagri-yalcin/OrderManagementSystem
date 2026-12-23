@@ -20,8 +20,8 @@ A console application for taking orders, written in C#. The menu is read from a 
 Needs the [.NET 8 SDK](https://dotnet.microsoft.com/download) or newer.
 
 ```bash
-git clone https://github.com/cagri-yalcin/SiparisYonetimSistemi.git
-cd SiparisYonetimSistemi/OrderManagementSystem
+git clone https://github.com/cagri-yalcin/OrderManagementSystem.git
+cd OrderManagementSystem/OrderManagementSystem
 dotnet run
 ```
 
