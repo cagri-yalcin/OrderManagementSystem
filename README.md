@@ -4,18 +4,7 @@ A console application for taking orders, written in C#. The menu is read from a 
 
 [Türkçe özet](#türkçe-özet)
 
-```text
-=== ORDER MANAGEMENT SYSTEM ===
-------------------------------
-1 - Show menu
-2 - Order
-3 - List orders
-4 - Remove an order
-5 - Exit
-6 - About
-7 - Clear cart
-Your choice:
-```
+![The cart with quantities, subtotals and the total](docs/cart.png)
 
 ## Features
 
